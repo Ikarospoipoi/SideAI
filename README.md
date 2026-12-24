@@ -1,30 +1,30 @@
 # SideAI for Mac
 
-**还记得 SQL 里的一个词，却找不到当时那条回复？** 按 **Control + Option + 空格** 唤出 Mac 左侧的 AI 抽屉，在工作台搜索 SideAI 本机已有的消息正文。点击命中项，就能回到原消息。
+**上周那封英文邮件怎么写的？只记得 timeline 也能找回来。** 按 **Control + Option + 空格** 唤出 Mac 左侧的 AI 抽屉，在工作台搜索 SideAI 本机已有的消息正文。点击命中项，就能回到原消息。
 
-[在线试搜](https://sideai-for-mac.resourcefulhutch8.chatgpt.site) · [下载 Mac 开发版 ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) · [GitHub Release](https://github.com/Ikarospoipoi/SideAI/releases/tag/v0.11.0-preview.1) · [20 秒演示](demo/SideAI-20s.mp4) · [示例会话](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/conversations.json) · [iPhone 遥控端](#iphone) · [English](#english)
+[在线试搜](https://sideai-for-mac.resourcefulhutch8.chatgpt.site) · [下载 Mac 开发版 ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) · [GitHub Release](https://github.com/Ikarospoipoi/SideAI/releases/tag/v0.11.0-preview.1) · [20 秒演示](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/#watch) · [示例会话](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/everyday/conversations.json) · [iPhone 遥控端](#iphone) · [English](#english)
 
-**Apple Silicon · macOS 14+ · 中文界面**。此版本未经 Apple 公证，macOS 可能阻止打开。[安装与校验](releases/README.md)
+**免费开发预览 · Apple Silicon · macOS 14+ · 中文界面**。此版本未经 Apple 公证，macOS 可能阻止打开。[安装与校验](releases/README.md)
 
-![SideAI 的示例回复中有一段订单查询 SQL](demo/cover.png)
+![在 SideAI 侧栏找回英文邮件的原话](demo/cover.png)
 
 ### 用三段示例找回一条回复
 
 SideAI 0.11.0（构建 12）沿用 2026 年 11 月 19 日的 Mac 开发快照，只有本地临时签名。请保留系统安全设置。可以先看下方原生界面截图。
 
 <details>
-<summary>看看搜 pending 的结果</summary>
+<summary>看看搜 timeline 的结果</summary>
 
-![在工作台搜 pending，找到订单查询会话](demo/result.png)
+![在工作台搜 timeline，找到邮件里的那句英文](demo/result.png)
 
 这是原生工作台组件，预填了搜索词。三条记录均为虚构示例。
 
 </details>
 
-1. 下载 [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) 和 [conversations.json](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/conversations.json)。解压并将 SideAI.app 拖入「应用程序」。
+1. 下载 [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) 和 [conversations.json](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/everyday/conversations.json)。解压并将 SideAI.app 拖入「应用程序」。
 2. 启动 SideAI，按 **Control + Option + 空格**。也可以点击菜单栏图标。点齿轮 → **会话** → **导入 ChatGPT conversations.json**，选择示例文件。
-3. 回到侧栏，点 **打开工作台** → **全文搜索**。先取消「仅当前项目」，试搜 `pending` 或 `pending orders`。点「订单列表查询变慢了（示例）」，应该能看到 `WHERE status = 'pending'`。
-4. 想试另两条？搜「幂等键」或「缩略图」。工作台的全文搜索会查本地标题与正文，普通会话列表的搜索框只查标题。
+3. 回到侧栏，点 **打开工作台** → **全文搜索**。取消勾选「仅当前项目」，输入 `timeline`。点「跟进上周的邮件（示例）」，就能看到 “Do you have an updated timeline?”
+4. 想试另两条？搜「行李」或「封面」。工作台的全文搜索会查本地标题与正文，普通会话列表的搜索框只查标题。
 
 导入和搜索示例无需模型账号。导入后，三条只读记录会保存在本机。搜索只查已有文本，不能自动取到其他应用的全部历史。若导入自己的档案，请使用符合格式的 JSON 会话数组，单个文件不超过 100 MB，最多 20,000 条会话。导入选中分支的文本，不含原附件文件。
 
@@ -50,11 +50,11 @@ iOS 17 及以上。在 iPhone 上查看任务、发指令或处理审批，Mac �
 <a id="english"></a>
 ## English
 
-Find a reply you remember by a single word. SideAI is a native Mac sidebar that searches titles and message text already stored in SideAI. **The app interface is in Chinese.** This development build runs on Apple Silicon with macOS 14 or later. It is ad hoc signed and has not been notarized by Apple. macOS may block it. Keep system protections enabled.
+Remember the word “timeline” but forgot how you phrased a follow-up email? SideAI is a native Mac sidebar that searches titles and message text already stored in SideAI. **The app interface is in Chinese.** The free development preview runs on Apple Silicon with macOS 14 or later. It is ad hoc signed and has not been notarized by Apple. macOS may block it. Keep system protections enabled.
 
-1. [Interactive demo](https://sideai-for-mac.resourcefulhutch8.chatgpt.site?lang=en) · Get the [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) and fictional [conversations.json](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/conversations.json). Unzip the app, move it to Applications and launch it.
+1. [Interactive demo](https://sideai-for-mac.resourcefulhutch8.chatgpt.site?lang=en) · Get the [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) and fictional [conversations.json](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/everyday/conversations.json). Unzip the app, move it to Applications and launch it.
 2. Press **Control + Option + Space**. Open the gear → **会话** → **导入 ChatGPT conversations.json** and choose the sample. The three read-only chats are stored on your Mac.
-3. Open **工作台 → 全文搜索**, leave **仅当前项目** unchecked and type `pending`. Open the matching reply to see the SQL. The sample import and search require no model account.
+3. Open **工作台 → 全文搜索**, leave **仅当前项目** unchecked and type `timeline`. Open the match to read the follow-up email. The sample import and search require no model account.
 
 Search works on local text. To continue an imported chat, set up an API connection and make a copy. Sending a message shares context with your provider and may incur charges. Cross-chat memory is on by default and may include excerpts from other chats. Check **设置 → 跨会话记忆** before importing private material.
 

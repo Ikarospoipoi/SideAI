@@ -1,0 +1,128 @@
+[
+  {
+    "id": "sideai-everyday-2026-0",
+    "title": "跟进上周的邮件（示例）",
+    "current_node": "sideai-everyday-2026-0-a",
+    "update_time": 1797800000,
+    "mapping": {
+      "sideai-everyday-2026-0-u": {
+        "parent": null,
+        "children": [
+          "sideai-everyday-2026-0-a"
+        ],
+        "message": {
+          "id": "sideai-everyday-2026-0-u",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "对方上周说会发新版设计稿，怎么用英文问进度，语气自然一点？"
+            ]
+          }
+        }
+      },
+      "sideai-everyday-2026-0-a": {
+        "parent": "sideai-everyday-2026-0-u",
+        "children": [],
+        "message": {
+          "id": "sideai-everyday-2026-0-a",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "Hi Sam, just checking in on the revised designs. Do you have an updated timeline? Thanks!\n\n如果前面已经打过招呼，可以直接用第二句。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "sideai-everyday-2026-1",
+    "title": "周末出行清单（示例）",
+    "current_node": "sideai-everyday-2026-1-a",
+    "update_time": 1797799000,
+    "mapping": {
+      "sideai-everyday-2026-1-u": {
+        "parent": null,
+        "children": [
+          "sideai-everyday-2026-1-a"
+        ],
+        "message": {
+          "id": "sideai-everyday-2026-1-u",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "周末出去住一晚，出门前最容易忘记的东西有哪些？"
+            ]
+          }
+        }
+      },
+      "sideai-everyday-2026-1-a": {
+        "parent": "sideai-everyday-2026-1-u",
+        "children": [],
+        "message": {
+          "id": "sideai-everyday-2026-1-a",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "收行李时，把充电器、耳机和洗漱包放在同一个袋子里。出门前再摸一下口袋，确认钥匙、手机和证件都带好了。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "sideai-everyday-2026-2",
+    "title": "整理相册（示例）",
+    "current_node": "sideai-everyday-2026-2-a",
+    "update_time": 1797798000,
+    "mapping": {
+      "sideai-everyday-2026-2-u": {
+        "parent": null,
+        "children": [
+          "sideai-everyday-2026-2-a"
+        ],
+        "message": {
+          "id": "sideai-everyday-2026-2-u",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "想把旅行照片做成一本小相册，第一页放什么？"
+            ]
+          }
+        }
+      },
+      "sideai-everyday-2026-2-a": {
+        "parent": "sideai-everyday-2026-2-u",
+        "children": [],
+        "message": {
+          "id": "sideai-everyday-2026-2-a",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "封面可以选一张留白多的街景，写上城市和月份。翻开第一页，放一张出发时拍的照片。"
+            ]
+          }
+        }
+      }
+    }
+  }
+]
