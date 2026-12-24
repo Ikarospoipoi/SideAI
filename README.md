@@ -2,7 +2,7 @@
 
 **还记得 SQL 里的一个词，却找不到当时那条回复？** 按 **Control + Option + 空格** 唤出 Mac 左侧的 AI 抽屉，在工作台搜索 SideAI 本机已有的消息正文。点击命中项，就能回到原消息。
 
-[在线试搜](https://sideai-for-mac.resourcefulhutch8.chatgpt.site) · [下载 Mac 开发版 ZIP](https://github.com/Ikarospoipoi/SideAI/raw/b94439f01816cdcbed3e9770b6752d81b45f4bdc/releases/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) · [20 秒演示](demo/SideAI-20s.mp4) · [示例会话](https://github.com/Ikarospoipoi/SideAI/raw/refs/heads/main/demo/conversations.json) · [iPhone 遥控端](#iphone) · [English](#english)
+[在线试搜](https://sideai-for-mac.resourcefulhutch8.chatgpt.site) · [下载 Mac 开发版 ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) · [GitHub Release](https://github.com/Ikarospoipoi/SideAI/releases/tag/v0.11.0-preview.1) · [20 秒演示](demo/SideAI-20s.mp4) · [示例会话](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/conversations.json) · [iPhone 遥控端](#iphone) · [English](#english)
 
 **Apple Silicon · macOS 14+ · 中文界面**。此版本未经 Apple 公证，macOS 可能阻止打开。[安装与校验](releases/README.md)
 
@@ -21,7 +21,7 @@ SideAI 0.11.0（构建 12）沿用 2026 年 11 月 19 日的 Mac 开发快照，
 
 </details>
 
-1. 下载 [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/raw/b94439f01816cdcbed3e9770b6752d81b45f4bdc/releases/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) 和 [conversations.json](https://github.com/Ikarospoipoi/SideAI/raw/refs/heads/main/demo/conversations.json)。解压并将 SideAI.app 拖入「应用程序」。
+1. 下载 [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) 和 [conversations.json](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/conversations.json)。解压并将 SideAI.app 拖入「应用程序」。
 2. 启动 SideAI，按 **Control + Option + 空格**。也可以点击菜单栏图标。点齿轮 → **会话** → **导入 ChatGPT conversations.json**，选择示例文件。
 3. 回到侧栏，点 **打开工作台** → **全文搜索**。先取消「仅当前项目」，试搜 `pending` 或 `pending orders`。点「订单列表查询变慢了（示例）」，应该能看到 `WHERE status = 'pending'`。
 4. 想试另两条？搜「幂等键」或「缩略图」。工作台的全文搜索会查本地标题与正文，普通会话列表的搜索框只查标题。
@@ -43,7 +43,7 @@ SideAI 0.11.0（构建 12）沿用 2026 年 11 月 19 日的 Mac 开发快照，
 <a id="iphone"></a>
 ### iPhone 遥控端
 
-[下载 iPhone Xcode 工程](https://github.com/Ikarospoipoi/SideAI/raw/refs/heads/main/releases/SideAI-iPhone-0.11.0-Xcode.zip) · [安装与配对](docs/IOS_REMOTE.md)
+[下载 iPhone Xcode 工程](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-iPhone-0.11.0-Xcode.zip) · [安装与配对](docs/IOS_REMOTE.md)
 
 iOS 17 及以上。在 iPhone 上查看任务、发指令或处理审批，Mac 需要保持唤醒并运行 SideAI。请用 Mac 解压并打开 `ios/SideAI.xcodeproj`，选自己的 Team 后安装到手机。免费 Personal Team 描述文件七天后过期，需要重新构建安装。请保护好配对码。当前提供源码，尚未开放 App Store 或 TestFlight 安装。
 
@@ -52,7 +52,7 @@ iOS 17 及以上。在 iPhone 上查看任务、发指令或处理审批，Mac �
 
 Find a reply you remember by a single word. SideAI is a native Mac sidebar that searches titles and message text already stored in SideAI. **The app interface is in Chinese.** This development build runs on Apple Silicon with macOS 14 or later. It is ad hoc signed and has not been notarized by Apple. macOS may block it. Keep system protections enabled.
 
-1. [Interactive demo](https://sideai-for-mac.resourcefulhutch8.chatgpt.site?lang=en) · Get the [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/raw/b94439f01816cdcbed3e9770b6752d81b45f4bdc/releases/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) and fictional [conversations.json](https://github.com/Ikarospoipoi/SideAI/raw/refs/heads/main/demo/conversations.json). Unzip the app, move it to Applications and launch it.
+1. [Interactive demo](https://sideai-for-mac.resourcefulhutch8.chatgpt.site?lang=en) · Get the [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) and fictional [conversations.json](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/conversations.json). Unzip the app, move it to Applications and launch it.
 2. Press **Control + Option + Space**. Open the gear → **会话** → **导入 ChatGPT conversations.json** and choose the sample. The three read-only chats are stored on your Mac.
 3. Open **工作台 → 全文搜索**, leave **仅当前项目** unchecked and type `pending`. Open the matching reply to see the SQL. The sample import and search require no model account.
 
@@ -60,7 +60,7 @@ Search works on local text. To continue an imported chat, set up an API connecti
 
 [Report a problem](https://github.com/Ikarospoipoi/SideAI/issues/new/choose). Please omit personal data, credentials, logs and chat exports.
 
-The [iPhone companion](https://github.com/Ikarospoipoi/SideAI/raw/refs/heads/main/releases/SideAI-iPhone-0.11.0-Xcode.zip) requires iOS 17+, a Mac running SideAI, and local signing in Xcode. This is a source project. [Setup](docs/IOS_REMOTE.md)
+The [iPhone companion](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-iPhone-0.11.0-Xcode.zip) requires iOS 17+, a Mac running SideAI, and local signing in Xcode. This is a source project. [Setup](docs/IOS_REMOTE.md)
 
 ### 技术资料与其他平台
 

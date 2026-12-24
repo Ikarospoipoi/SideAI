@@ -1,10 +1,10 @@
 # SideAI 开发版安装包
 
-[本次试用说明](0.11.0-preview.1.md) · [示例会话](https://github.com/Ikarospoipoi/SideAI/raw/refs/heads/main/demo/conversations.json) · [SHA-256 文件校验](SHA256SUMS.txt)
+[发布与附件](https://github.com/Ikarospoipoi/SideAI/releases/tag/v0.11.0-preview.1) · [本次试用说明](0.11.0-preview.1.md) · [示例会话](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/conversations.json) · [SHA-256 文件校验](SHA256SUMS.txt)
 
 ## macOS · 2026-11-19
 
-[下载 SideAI 0.11.0 工作台开发版（Apple Silicon）](https://github.com/Ikarospoipoi/SideAI/raw/refs/heads/main/releases/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip)
+[下载 SideAI 0.11.0 工作台开发版（Apple Silicon）](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip)
 
 - 要求：Apple Silicon（arm64），macOS 14+；不是 Intel 通用二进制。
 - 安装：解压 ZIP，将 `SideAI.app` 拖到“应用程序”，退出旧版后打开新版。
@@ -21,7 +21,7 @@ f2bec08ab97475d23a6fb0597cbfe260197b5f32e822c42a455ef5d37c919639  SideAI-0.11.0-
 
 ## iPhone · Xcode 工程
 
-[下载 SideAI iPhone 遥控端工程](https://github.com/Ikarospoipoi/SideAI/raw/refs/heads/main/releases/SideAI-iPhone-0.11.0-Xcode.zip)。保留解压后的完整文件夹，在 Mac 上打开 `ios/SideAI.xcodeproj`。选择 SideAI scheme，在 SideAIPhone target 的 Signing & Capabilities 里设置自己的 Team 和唯一 Bundle ID，连接设备并运行。支持 iOS 17 及以上，需保持 Mac 端运行。使用免费个人团队时，描述文件在签发七天后过期，请重新构建和安装。详见 [Apple 开发者账户说明](https://developer.apple.com/cn/help/account/basics/about-your-developer-account/) 和 [配对步骤](../docs/IOS_REMOTE.md)。
+[下载 SideAI iPhone 遥控端工程](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-iPhone-0.11.0-Xcode.zip)。保留解压后的完整文件夹，在 Mac 上打开 `ios/SideAI.xcodeproj`。选择 SideAI scheme，在 SideAIPhone target 的 Signing & Capabilities 里设置自己的 Team 和唯一 Bundle ID，连接设备并运行。支持 iOS 17 及以上，需保持 Mac 端运行。使用免费个人团队时，描述文件在签发七天后过期，请重新构建和安装。详见 [Apple 开发者账户说明](https://developer.apple.com/cn/help/account/basics/about-your-developer-account/) 和 [配对步骤](../docs/IOS_REMOTE.md)。
 
 ## 原开发快照的发布记录
 
