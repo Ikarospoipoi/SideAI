@@ -1,0 +1,39 @@
+name: Publish SideAI 0.11.0 preview
+on:
+  push:
+    branches: ['publish/sideai-0.11.0-preview.1']
+    paths: ['.github/workflows/publish-0.11-preview.yml']
+permissions:
+  contents: write
+concurrency:
+  group: sideai-0-11-0-preview-1
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.repository == 'Ikarospoipoi/SideAI'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    env:
+      TARGET: 86dcfee02b9d83ea408abe43064e2dd3b785eb9f
+      GH_REPO: Ikarospoipoi/SideAI
+    steps:
+      - name: Download only the published files from the pinned public commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          for path in releases/0.11.0-preview.1.md releases/SHA256SUMS.txt releases/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip releases/SideAI-iPhone-0.11.0-Xcode.zip demo/conversations.json demo/SideAI-20s.mp4; do
+            curl -fsSL --retry 3 --max-time 30 "https://raw.githubusercontent.com/$GH_REPO/$TARGET/$path" --output "$(basename "$path")"
+          done
+          echo "cd7a0ce731cc195ebbefcd580c5616f2070f8f99c5200a58fee9f6a3a3e579e2  0.11.0-preview.1.md" | sha256sum -c -
+          echo "3d448c391ba52783f0809099840ca2c15ed49b2e813fff426215ec658218b151  SHA256SUMS.txt" | sha256sum -c -
+          sha256sum --strict -c SHA256SUMS.txt
+      - name: Publish the verified preview without replacing any existing release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create v0.11.0-preview.1 --repo "$GH_REPO" --target "$TARGET" --prerelease \
+            --title 'SideAI 0.11.0 Preview · Mac + iPhone Remote (Xcode)' \
+            --notes-file 0.11.0-preview.1.md \
+            SideAI-0.11.0-workbench-20261119-macOS-arm64.zip SideAI-iPhone-0.11.0-Xcode.zip conversations.json SideAI-20s.mp4 SHA256SUMS.txt
