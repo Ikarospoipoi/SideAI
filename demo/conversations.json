@@ -1,0 +1,128 @@
+[
+  {
+    "id": "sideai-demo-20261224-0",
+    "title": "订单列表查询变慢了（示例）",
+    "current_node": "sideai-demo-20261224-0-a",
+    "update_time": 1797800000,
+    "mapping": {
+      "sideai-demo-20261224-0-u": {
+        "parent": null,
+        "children": [
+          "sideai-demo-20261224-0-a"
+        ],
+        "message": {
+          "id": "sideai-demo-20261224-0-u",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "翻页变慢，应该先查什么？"
+            ]
+          }
+        }
+      },
+      "sideai-demo-20261224-0-a": {
+        "parent": "sideai-demo-20261224-0-u",
+        "children": [],
+        "message": {
+          "id": "sideai-demo-20261224-0-a",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "先看执行计划，分清耗时来自扫描还是排序。\n\n```sql\nEXPLAIN SELECT id, total\nFROM orders\nWHERE status = 'pending'\nORDER BY created_at DESC;\n```\n先记录扫描行数，再用同一批数据验证。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "sideai-demo-20261224-1",
+    "title": "导出任务重复执行（示例）",
+    "current_node": "sideai-demo-20261224-1-a",
+    "update_time": 1797799000,
+    "mapping": {
+      "sideai-demo-20261224-1-u": {
+        "parent": null,
+        "children": [
+          "sideai-demo-20261224-1-a"
+        ],
+        "message": {
+          "id": "sideai-demo-20261224-1-u",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "怎样避免重试时重复导出？"
+            ]
+          }
+        }
+      },
+      "sideai-demo-20261224-1-a": {
+        "parent": "sideai-demo-20261224-1-u",
+        "children": [],
+        "message": {
+          "id": "sideai-demo-20261224-1-a",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "给每次导出分配一个幂等键，重试时沿用它。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "sideai-demo-20261224-2",
+    "title": "商品图片加载慢（示例）",
+    "current_node": "sideai-demo-20261224-2-a",
+    "update_time": 1797798000,
+    "mapping": {
+      "sideai-demo-20261224-2-u": {
+        "parent": null,
+        "children": [
+          "sideai-demo-20261224-2-a"
+        ],
+        "message": {
+          "id": "sideai-demo-20261224-2-u",
+          "author": {
+            "role": "user"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "如何排查缩略图加载耗时？"
+            ]
+          }
+        }
+      },
+      "sideai-demo-20261224-2-a": {
+        "parent": "sideai-demo-20261224-2-u",
+        "children": [],
+        "message": {
+          "id": "sideai-demo-20261224-2-a",
+          "author": {
+            "role": "assistant"
+          },
+          "content": {
+            "content_type": "text",
+            "parts": [
+              "分别测量图片下载和解码耗时。"
+            ]
+          }
+        }
+      }
+    }
+  }
+]
