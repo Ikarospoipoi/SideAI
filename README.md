@@ -1,12 +1,20 @@
 # SideAI for Mac
 
-**上周那封英文邮件怎么写的？只记得 timeline 也能找回来。** 按 **Control + Option + 空格** 唤出 Mac 左侧的 AI 抽屉，在工作台搜索 SideAI 本机已有的消息正文。点击命中项，就能回到原消息。
+**One shortcut to open a Mac sidebar. Switch between GPT, Gemini, DeepSeek and Kimi while you write.** [Try the browser demo](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/?lang=en) · [English guide](#english)
 
-[在线试搜](https://sideai-for-mac.resourcefulhutch8.chatgpt.site) · [下载 Mac 开发版 ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) · [GitHub Release](https://github.com/Ikarospoipoi/SideAI/releases/tag/v0.11.0-preview.1) · [20 秒演示](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/#watch) · [示例会话](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/everyday/conversations.json) · [iPhone 遥控端](#iphone) · [English](#english)
+按 **Control + Option + 空格**，从 Mac 屏幕左侧呼出 SideAI。点顶部的 AI 名字切换连接，按 **Esc** 收起侧栏。每个连接分别保留会话和草稿。
+
+[试试切换 AI](https://sideai-for-mac.resourcefulhutch8.chatgpt.site) · [下载 Mac 开发版 ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) · [GitHub Release](https://github.com/Ikarospoipoi/SideAI/releases/tag/v0.11.0-preview.1) · [20 秒搜索演示](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/#watch) · [示例会话](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/everyday/conversations.json) · [iPhone 遥控端](#iphone)
 
 **免费开发预览 · Apple Silicon · macOS 14+ · 中文界面**。此版本未经 Apple 公证，macOS 可能阻止打开。[安装与校验](releases/README.md)
 
-![在 SideAI 侧栏找回英文邮件的原话](demo/cover.png)
+![Mac 左侧呼出 SideAI，在 GPT、Gemini、DeepSeek 和 Kimi 之间切换。图示为四个示例连接。](demo/switch-zh.png)
+
+### 同一句邮件，换个 AI 再问
+
+1. 点击「添加 AI」，用自己的账号或 API 密钥分别接入服务。[连接指南](docs/SideAI_v0.8_连接指南.md)
+2. 把 “Do you have an updated timeline?” 贴给 GPT，问「能委婉一点吗？」点顶部的 AI 名字切到 Gemini，再贴原句，请它换个口语些的说法。
+3. 切回 GPT，之前没发的草稿还在。每次只向当前选择的服务发送消息，额度和费用取决于服务商。跨会话记忆默认开启，可能随消息附上相关摘录。[检查记忆设置](docs/CROSS_CONVERSATION_MEMORY.md)
 
 ### 用三段示例找回一条回复
 
@@ -50,9 +58,19 @@ iOS 17 及以上。在 iPhone 上查看任务、发指令或处理审批，Mac �
 <a id="english"></a>
 ## English
 
-Remember the word “timeline” but forgot how you phrased a follow-up email? SideAI is a native Mac sidebar that searches titles and message text already stored in SideAI. **The app interface is in Chinese.** The free development preview runs on Apple Silicon with macOS 14 or later. It is ad hoc signed and has not been notarized by Apple. macOS may block it. Keep system protections enabled.
+**Press Control + Option + Space** to open SideAI on the left of your Mac screen. Click the AI name at the top to switch providers. Press **Esc** to return to your email.
 
-1. [Interactive demo](https://sideai-for-mac.resourcefulhutch8.chatgpt.site?lang=en) · Get the [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) and fictional [conversations.json](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/everyday/conversations.json). Unzip the app, move it to Applications and launch it.
+![SideAI for Mac with four sample connections and an email draft](demo/switch-en.png)
+
+Choose **添加 AI** (Add AI) to connect your own accounts or API keys. Paste a sentence into GPT and ask for a softer tone. Switch to Gemini and paste the same sentence to ask for a shorter version. Each connection keeps its own drafts and conversations. A message goes to the selected provider only. Provider limits and fees may apply. Cross-chat memory is on by default and can add relevant excerpts to your message.
+
+[Try switching providers in your browser](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/?lang=en#switch-demo). The web demo uses sample drafts and makes no model calls.
+
+**The app interface is in Chinese.** The free development preview runs on Apple Silicon with macOS 14 or later. It is ad hoc signed and has not been notarized by Apple. macOS may block it. Keep system protections enabled.
+
+### Search your saved chats
+
+1. [Interactive search demo](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/?lang=en#demo) · Get the [Mac ZIP](https://github.com/Ikarospoipoi/SideAI/releases/download/v0.11.0-preview.1/SideAI-0.11.0-workbench-20261119-macOS-arm64.zip) and fictional [conversations.json](https://sideai-for-mac.resourcefulhutch8.chatgpt.site/everyday/conversations.json). Unzip the app, move it to Applications and launch it.
 2. Press **Control + Option + Space**. Open the gear → **会话** → **导入 ChatGPT conversations.json** and choose the sample. The three read-only chats are stored on your Mac.
 3. Open **工作台 → 全文搜索**, leave **仅当前项目** unchecked and type `timeline`. Open the match to read the follow-up email. The sample import and search require no model account.
 
